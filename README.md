@@ -1,2 +1,2 @@
 # AutomationTest
-first time creating this.
+first time creating this. happy to explore
